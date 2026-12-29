@@ -1,0 +1,17 @@
+[package]
+name = "iaiso-governor"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Universal governor core (Rust): controller-level throttle + resource-alignment score with a hash-chained evidence trail. No external dependencies."
+repository = "https://github.com/SmartTasksOrg/iaiso-governor-rs"
+keywords = ["governance", "throttle", "edge", "evidence", "safety"]
+categories = ["embedded", "algorithms"]
+
+[lib]
+name = "iaiso_governor"
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
