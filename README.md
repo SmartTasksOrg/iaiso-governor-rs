@@ -42,6 +42,24 @@ contained whether or not it cooperates. New here? Start with the [IAIso framewor
 for the model, then pick the system above that matches your angle. Full list: [SmartTasksOrg on GitHub](https://github.com/SmartTasksOrg).
 <!-- /smarttasks-finder -->
 
+<!-- smarttasks-stackmap -->
+## ðŸ§± Where this fits in the stack
+
+Position of **iaiso-governor-rs** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
+
+**Supporting repos it depends on (upstream):** none declared â€” this repo stands alone at the base of its chain.
+
+**Dependent repos that build on it (downstream):** [sf-smartnetguard](https://github.com/SmartTasksOrg/sf-smartnetguard), [sf-smartvehicleguard](https://github.com/SmartTasksOrg/sf-smartvehicleguard)
+
+```mermaid
+flowchart TD
+  iaiso_governor_rs([iaiso-governor-rs]):::self
+  iaiso_governor_rs --> sf_smartnetguard([sf-smartnetguard])
+  iaiso_governor_rs --> sf_smartvehicleguard([sf-smartvehicleguard])
+  classDef self fill:#0b6,stroke:#073,color:#fff;
+```
+<!-- /smarttasks-stackmap -->
+
 ## The problem
 
 Governance usually lives in the cloud, but the place that most needs a throttle is often the
